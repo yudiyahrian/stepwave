@@ -1,0 +1,8 @@
+[build]
+public_url = "./"
+
+# The engine is a WebAssembly file of its own, because it runs on the audio thread.
+[[hooks]]
+stage = "pre_build"
+command = "cargo"
+command_arguments = ["build", "--release", "--package", "stepwave-engine", "--target", "wasm32-unknown-unknown", "--target-dir", "target"]

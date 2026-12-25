@@ -1,0 +1,13 @@
+[package]
+name = "stepwave-engine"
+version = "1.0.0"
+edition = "2024"
+rust-version = "1.95"
+description = "The sound of Stepwave: seven instruments, a sequencer and two effects."
+publish = false
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[lints]
+workspace = true
